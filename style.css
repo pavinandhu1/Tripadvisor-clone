@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 /* General */
 
@@ -5,17 +6,27 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+=======
+* {
+    margin: 0px;
+    padding: 0px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 body {
     font-family: "Poppins", sans-serif;
     width: 100%;
+<<<<<<< HEAD
     overflow-x: hidden;
 }
 
 
 /* Navbar */
 
+=======
+}
+
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .navbar {
     display: flex;
     gap: 25px;
@@ -56,9 +67,12 @@ body {
     display: none;
 }
 
+<<<<<<< HEAD
 
 /* Categories */
 
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .categories {
     margin-top: 80px;
     display: flex;
@@ -71,11 +85,19 @@ body {
 .categories__s2 {
     display: flex;
     gap: 15px;
+<<<<<<< HEAD
+=======
+
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .categories__s2_menu {
     display: flex;
+<<<<<<< HEAD
     gap: 5px;
+=======
+    gap: 2px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .categories__s3 {
@@ -87,6 +109,11 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+<<<<<<< HEAD
+=======
+    top: 60px;
+    z-index: 1;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .categories__s3 input {
@@ -107,9 +134,12 @@ body {
     text-align: center;
 }
 
+<<<<<<< HEAD
 
 /* Trip Image */
 
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .trip-image {
     margin: 40px;
 }
@@ -118,6 +148,7 @@ body {
     width: 100%;
 }
 
+<<<<<<< HEAD
 
 /* Recommended */
 
@@ -125,14 +156,23 @@ body {
     padding: 10px;
     margin-left: 30px;
     margin-top: 0;
+=======
+.Recommended {
+    padding: 10px;
+    margin-left: 30px;
+    margin-top: 0px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
+<<<<<<< HEAD
 
 /* Restaurant Cards */
 
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .restaurent-container {
     padding: 40px;
     display: flex;
@@ -143,6 +183,7 @@ body {
 .restaurent-container__card {
     flex-grow: 1;
     flex-basis: 30%;
+<<<<<<< HEAD
     min-width: 0;
     position: relative;
 }
@@ -150,13 +191,23 @@ body {
 .restaurent-container__card:hover {
     transform: translateY(-5px);
     transition: 0.3s;
+=======
+    position: relative;
+}
+.restaurent-container__card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;   
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .restaurent-container__card img {
     height: 200px;
     width: 100%;
     padding: 2px;
+<<<<<<< HEAD
     object-fit: cover;
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .restaurent-container__card p {
@@ -171,9 +222,12 @@ body {
     box-shadow: 2px 2px 5px white;
 }
 
+<<<<<<< HEAD
 
 /* Help Container */
 
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .help-container {
     display: flex;
     margin: 40px;
@@ -181,7 +235,10 @@ body {
     background-color: #ff9d00;
     align-items: center;
     border-radius: 10px;
+<<<<<<< HEAD
     gap: 20px;
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .help-container__s1 {
@@ -189,12 +246,16 @@ body {
 }
 
 .help-container__s1 img {
+<<<<<<< HEAD
     width: 100%;
     max-width: 500px;
 }
 
 .help-container__s2 {
     flex: 1;
+=======
+    width: 500px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .help-container__s2 button {
@@ -208,9 +269,12 @@ body {
     border-radius: 10px;
 }
 
+<<<<<<< HEAD
 
 /* Chennai Cards */
 
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .chennai_container {
     padding: 40px;
     display: flex;
@@ -222,6 +286,7 @@ body {
 .chennai-container__card {
     flex-grow: 1;
     flex-basis: 30%;
+<<<<<<< HEAD
     min-width: 0;
     position: relative;
 }
@@ -229,34 +294,58 @@ body {
 .chennai-container__card:hover {
     transform: translateY(-5px);
     transition: 0.3s;
+=======
+    position: relative;
+
+}
+.chennai-container__card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;   
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .chennai-container__card img {
     height: 200px;
     width: 100%;
     padding: 2px;
+<<<<<<< HEAD
     object-fit: cover;
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .chennai-container__card p {
     position: absolute;
     top: 20px;
+<<<<<<< HEAD
     right: 10px;
+=======
+    left: 350px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     background-color: white;
     padding: 5px;
     border-radius: 15px;
 }
 
+<<<<<<< HEAD
 
 /* Arrows */
 
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .chennai_container section {
     position: absolute;
     background-color: white;
     padding: 5px;
     border-radius: 15px;
+<<<<<<< HEAD
     right: 10px;
     top: 150px;
+=======
+    left: 95%;
+    top: 150px;
+    border: grey;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     box-shadow: 2px 2px 5px grey;
 }
 
@@ -265,24 +354,39 @@ body {
     background-color: white;
     padding: 5px;
     border-radius: 15px;
+<<<<<<< HEAD
     right: 10px;
     top: 400px;
+=======
+    left: 95%;
+    top: 400px;
+    border: grey;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     box-shadow: 2px 2px 5px grey;
 }
 
 #arrow__1 {
     display: none;
+<<<<<<< HEAD
 }
 
 
 /* Footer */
 
+=======
+
+}
+
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 .footer {
     padding: 30px;
     background-color: rgb(247, 230, 233);
     color: black;
     display: flex;
+<<<<<<< HEAD
     gap: 20px;
+=======
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .footer__one {
@@ -306,6 +410,7 @@ body {
     margin: 10px;
 }
 
+<<<<<<< HEAD
 
 /* Address */
 
@@ -316,13 +421,25 @@ body {
     padding: 20px;
     background-color: rgb(247, 230, 233);
     gap: 20px;
+=======
+.address {
+    display: flex;
+    padding: 20px;
+    background-color: rgb(247, 230, 233);
+    gap: 400px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .address__S1 {
     display: flex;
     flex-wrap: wrap;
+<<<<<<< HEAD
     width: 65%;
     gap: 8px;
+=======
+    width: 30%;
+    gap: 5px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     align-items: center;
 }
 
@@ -333,29 +450,58 @@ body {
 .address__s2 {
     gap: 5px;
     display: flex;
+<<<<<<< HEAD
 }
 
 .address__s2__1,
 .address__s2__2 {
     display: flex;
     align-items: center;
+=======
+
+}
+
+.address__s2__1 {
+    display: flex;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     gap: 20px;
     background-color: white;
     border: solid 2px grey;
     padding: 7px;
+<<<<<<< HEAD
     border-radius: 5px;
 }
 
 
 /* Social Media */
+=======
+    height: 10px;
+    border-radius: 5px;
+}
+
+.address__s2__2 {
+    display: flex;
+    gap: 20px;
+    background-color: white;
+    border: solid 2px grey;
+    padding: 7px;
+    height: 10px;
+    border-radius: 5px;
+}
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 
 .logos {
     background-color: rgb(247, 230, 233);
     display: flex;
+<<<<<<< HEAD
     justify-content: space-between;
     align-items: center;
     padding: 20px;
     gap: 20px;
+=======
+    padding: 20px;
+    gap: 350px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
 }
 
 .logos__s1 {
@@ -371,6 +517,7 @@ body {
     gap: 20px;
 }
 
+<<<<<<< HEAD
 
 /* Tablet View */
 
@@ -378,21 +525,41 @@ body {
 
     .navbar {
         justify-content: space-between;
+=======
+@media screen and (max-width:950px) {
+    body {
+        font-size: 15px;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     }
 
     .navbar__s2 {
         display: none;
     }
 
+<<<<<<< HEAD
+=======
+    .categories {
+        display: none;
+    }
+
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     .navbar__s4 {
         display: block;
     }
 
+<<<<<<< HEAD
     .restaurent-container__card,
+=======
+    .restaurent-container__card {
+        flex-basis: 40%;
+    }
+
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     .chennai-container__card {
         flex-basis: 40%;
     }
 
+<<<<<<< HEAD
     .help-container__s1 img {
         max-width: 300px;
     }
@@ -671,10 +838,165 @@ body {
 
     .logos__s1 {
         width: 100%;
+=======
+    .help-container {
+        margin: 20px;
+        padding: 5px;
+    }
+
+    .help-container__s1 {
+        width: 30%;
+    }
+
+    .help-container__s1 img {
+        width: 200px;
+    }
+
+    .help-container__s2 {
+        width: 40%;
+        margin-left: 120px;
+    }
+
+    .help-container__s2 button {
+        width: 50%;
+        color: white;
+        padding: 5px;
+        margin-left: 50px;
+        margin-top: 10px;
+        border-radius: 10px;
+
+    }
+
+    .chennai-container__card {
+        flex-basis: 40%;
+        position: relative;
+
+    }
+
+    .chennai-container__card p {
+        position: absolute;
+        top: 20px;
+        left: 350px;
+        background-color: white;
+        padding: 5px;
+        border-radius: 15px;
+    }
+
+    .chennai_container {
+        padding: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        position: relative;
+    }
+
+    .chennai_container section {
+        left: 92%;
+    }
+
+    #arrow {
+       
+        left: 92%;
+        top: 400px;
+    }
+
+    #arrow__1 {
+        display: block;
+        left: 92%;
+        top: 650px;
+
+    }
+
+    .footer {
+        padding: 20px;
+        background-color: rgb(247, 230, 233);
+        color: black;
+        display: flex;
+    }
+
+    .footer__one {
+        display: flex;
+        gap: 10px;
+    }
+
+    .big {
+        font-size: 12px;
+    }
+
+    .footer__one p {
+        margin: 8px;
+    }
+
+    .footer__two {
+        margin-left: 100px;
+    }
+
+    .footer__two p {
+        margin: 10px;
+    }
+
+    .address {
+        padding: 20px;
+        gap: 200px;
+        align-items: center;
+
+    }
+
+    .address__S1 {
+        display: flex;
+        flex-wrap: wrap;
+        width: 50%;
+        gap: 5px;
+        align-items: center;
+    }
+
+    .address__S1 img {
+        width: 50px;
+    }
+
+    .address__s2 {
+        gap: 5px;
+        display: flex;
+
+    }
+
+    .address__s2__1 {
+        display: flex;
+        gap: 20px;
+        background-color: white;
+        border: solid 2px grey;
+        padding: 7px;
+        height: 10px;
+        border-radius: 5px;
+        width: 100px;
+    }
+
+    .address__s2__2 {
+        display: flex;
+        gap: 20px;
+        background-color: white;
+        border: solid 2px grey;
+        padding: 7px;
+        height: 10px;
+        border-radius: 5px;
+        width: 100px;
+    }
+
+    .logos {
+        background-color: rgb(247, 230, 233);
+        display: flex;
+        padding: 20px;
+        gap: 2 50px;
+    }
+
+    .logos__s1 {
+        width: 60%;
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
     }
 
     .logos__s1 p {
         font-size: 12px;
+<<<<<<< HEAD
         line-height: 1.5;
     }
 
@@ -684,3 +1006,388 @@ body {
     }
 
 }
+=======
+    }
+
+    .logos__s2 {
+        display: flex;
+        gap: 20px;
+    }
+
+
+}
+
+
+@media screen and (max-width:800px) {
+    body {
+        font-size: 20px;
+    }
+
+    .navbar__s2 {
+        display: none;
+    }
+
+    .categories {
+        display: none;
+    }
+
+    .navbar__s4 {
+        display: block;
+    }
+
+    .restaurent-container__card {
+        flex-basis: 40%;
+    }
+
+    .chennai-container__card {
+        flex-basis: 40%;
+    }
+
+    .help-container {
+        margin: 20px;
+        padding: 5px;
+    }
+
+    .help-container__s1 {
+        width: 30%;
+    }
+
+    .help-container__s1 img {
+        width: 250px;
+    }
+
+    .help-container__s2 {
+        width: 40%;
+        margin-left: 120px;
+    }
+
+    .help-container__s2 button {
+        width: 50%;
+        color: white;
+        padding: 5px;
+        margin-left: 50px;
+        margin-top: 10px;
+        border-radius: 10px;
+
+    }
+
+    .chennai-container__card {
+        flex-basis: 40%;
+        position: relative;
+
+    }
+
+    .chennai-container__card p {
+        position: absolute;
+        top: 20px;
+        left: 250px;
+        background-color: white;
+        padding: 5px;
+        border-radius: 15px;
+    }
+
+    .chennai_container {
+        padding: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        position: relative;
+    }
+
+    .chennai_container section {
+
+        left: 92%;
+    }
+
+    .footer {
+        font-size: 12px;
+        padding: 20px;
+        background-color: rgb(247, 230, 233);
+        color: black;
+        display: flex;
+    }
+
+    .footer__one {
+        display: flex;
+        gap: 10px;
+    }
+
+    .big {
+        font-size: 12px;
+    }
+
+    .footer__one p {
+        margin: 8px;
+    }
+
+    .footer__two {
+        margin-left: 100px;
+    }
+
+    .footer__two p {
+        margin: 10px;
+    }
+
+    .address {
+        padding: 20px;
+        gap: 200px;
+        align-items: center;
+        font-size: 12px;
+    }
+
+    .address__S1 {
+        width: 600px;
+        gap: 2px;
+    }
+
+    .address__S1 img {
+        width: 50px;
+    }
+
+    .address__s2 {
+        gap: 5px;
+        display: flex;
+
+    }
+
+    .address__s2__1 {
+        gap: 20px;
+        padding: 7px;
+        height: 10px;
+        border-radius: 5px;
+        width: 100px;
+    }
+
+    .address__s2__2 {
+        display: flex;
+        gap: 20px;
+        background-color: white;
+        border: solid 2px grey;
+        padding: 7px;
+        height: 10px;
+        border-radius: 5px;
+        width: 100px;
+    }
+
+    .logos {
+        background-color: rgb(247, 230, 233);
+        display: flex;
+        padding: 20px;
+        gap: 2 50px;
+    }
+
+    .logos__s1 {
+        width: 60%;
+    }
+
+    .logos__s1 p {
+        font-size: 12px;
+    }
+
+    .logos__s2 {
+        display: flex;
+        gap: 20px;
+    }
+
+    #arrow {
+        left: 90%;
+        top: 450px;
+    }
+
+    #arrow__1 {
+        left: 90%;
+        top: 750px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    body {
+        font-size: 10px;
+    }
+
+    .navbar__s2 {
+        display: none;
+    }
+
+    .categories {
+        display: none;
+    }
+
+    .navbar__s4 {
+        display: block;
+    }
+
+    .restaurent-container__card {
+        flex-basis: 40%;
+    }
+
+    .chennai-container__card {
+        flex-basis: 30%;
+    }
+
+    .help-container {
+        display: flex;
+        margin: 20px;
+        padding: 10px;
+        background-color: #ff9d00;
+        align-items: center;
+        border-radius: 10px;
+    }
+
+    .help-container__s1 {
+        width: 30%;
+    }
+
+    .help-container__s1 img {
+        width: 200px;
+    }
+
+    .help-container__s2 {
+        width: 50%;
+        margin-left: 100px;
+    }
+
+    .help-container__s2 button {
+        background-color: black;
+        width: 60%;
+        color: white;
+        padding: 5px;
+        margin-left: 30px;
+        margin-top: 10px;
+        border: solid 2px black;
+        border-radius: 10px;
+
+    }
+
+    .chennai-container__card {
+        flex-grow: 1;
+        flex-basis: 40%;
+        position: relative; 
+
+    }
+
+    .chennai-container__card p {
+        position: absolute;
+        top: 20px;
+        left: 200px;
+        background-color: white;
+        padding: 5px;
+        border-radius: 15px;
+    }
+
+    .chennai_container {
+        padding: 40px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        position: relative;
+    }
+
+.chennai_container section {
+     left: 85%;
+    }
+
+    .footer {
+        font-size: 7px;
+        padding: 5px;
+        background-color: rgb(247, 230, 233);
+        color: black;
+        display: flex;
+        gap: 20px;
+    }
+
+    .footer__one {
+        display: flex;
+        gap: 10px;
+    }
+
+    .big {
+        font-size: 12px;
+    }
+
+    .footer__one p {
+        margin: 8px;
+    }
+
+    .footer__two {
+        margin-left: 100px;
+    }
+
+    .footer__two p {
+        margin: 10px;
+    }
+
+    .address {
+        padding: 5px;
+        gap: 100px;
+        align-items: center;
+        font-size: 7px;
+    }
+
+    .address__S1 {
+        width: 400px;
+        gap: 2px;
+    }
+
+    .address__S1 img {
+        width: 50px;
+    }
+
+    .address__s2 {
+        gap: 5px;
+        display: flex;
+
+    }
+
+    .address__s2__1 {
+        gap: 20px;
+        padding: 7px;
+        height: 10px;
+        border-radius: 5px;
+        width: 50px;
+    }
+
+    .address__s2__2 {
+        display: flex;
+        gap: 20px;
+        background-color: white;
+        border: solid 2px grey;
+        padding: 7px;
+        height: 10px;
+        border-radius: 5px;
+        width: 50px;
+    }
+
+    .logos {
+        background-color: rgb(247, 230, 233);
+        display: flex;
+        padding: 5px;
+        gap: 150px;
+        font-size: 7px;
+    }
+
+    .logos__s1 {
+        width: 60%;
+    }
+
+    .logos__s1 p {
+        font-size: 12px;
+    }
+
+    .logos__s2 {
+        display: flex;
+        gap: 20px;
+    }
+
+    #arrow {
+        left: 85%;
+        top: 400px;
+    }
+
+    #arrow__1 {
+        left: 85%;
+        top: 650px;
+    }
+
+}
+>>>>>>> e625bc5a3f44e3a33c394f9f5a8e3d1063707ec3
